@@ -20,7 +20,7 @@ Everything lives in a single `index.html` file — zero frameworks, build steps,
 
 ## How to Play
 
-1. **Launch:** Open `index.html` in any modern web browser (no server or install required).
+1. **Launch:**(https://mini-escape-room-newww.netlify.app)
 2. **Start:** Click **Enter the Study** to begin the `08:00` countdown.
 3. **Inspect:** Hover to highlight objects (subtle pulsing dots mark key spots) and click to examine clues or pick up items.
 4. **Use Items:** Click an item in the **Inventory** bar to equip it, then click the target object in the room to interact.
